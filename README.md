@@ -1,6 +1,6 @@
 # 짬짬이 퀴즈(3D) — 발행 저장소
 
-짬짬이 퀴즈 가운데 19종을 입체로 옮긴 전자칠판용 퀴즈 사이트입니다.
+짬짬이 퀴즈에서 고른 문제를 입체로 옮긴 전자칠판용 퀴즈 사이트입니다.
 
 - 주소: https://shway81-droid.github.io/jjam-quiz3d/
 - 소스: [shway81-droid/jjam-classroom](https://github.com/shway81-droid/jjam-classroom) 의 `quiz3d/` 폴더

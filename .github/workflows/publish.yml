@@ -61,7 +61,7 @@ jobs:
         with:
           node-version: '22'
 
-      # 서비스 워커 시험·메타데이터·폰트 커버리지·퀴즈 19종 정적 검증. 발행 직전에 한 번 더.
+      # 서비스 워커 시험·메타데이터·폰트 커버리지·퀴즈 정적 검증. 발행 직전에 한 번 더.
       - name: 검증
         if: steps.has.outputs.missing != 'true'
         run: cd src/quiz3d && npm test
